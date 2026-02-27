@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff6b35" />
+  <meta name="description"
+    content="7-Day Weekly Fat-Loss Workout Tracker with animated exercises and daily streak tracking" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="FitStreak" />
+
+  <title>FitStreak – Weekly Fat Loss Plan</title>
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════ TOP BAR ════════════ -->
+  <header class="top-bar">
+    <div class="app-title">FitStreak</div>
+    <div class="streak-badge" id="streak-badge" onclick="switchView('stats')">
+      <span class="fire">🔥</span>
+      <span class="streak-num" id="streak-num">0</span>
+      <span class="streak-label">day streak</span>
+    </div>
+  </header>
+
+  <!-- ════════════ MAIN CONTENT ════════════ -->
+  <main class="content">
+
+    <!-- TODAY VIEW -->
+    <section class="view active" id="view-today">
+      <!-- Rendered by app.js -->
+    </section>
+
+    <!-- SCHEDULE VIEW -->
+    <section class="view" id="view-schedule">
+      <!-- Rendered by app.js -->
+    </section>
+
+    <!-- STATS VIEW -->
+    <section class="view" id="view-stats">
+      <!-- Rendered by app.js -->
+    </section>
+
+  </main>
+
+  <!-- ════════════ BOTTOM NAV ════════════ -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" id="nav-today" onclick="switchView('today')">
+      <span class="nav-icon">🏋️</span>
+      <span class="nav-label">Today</span>
+    </button>
+    <button class="nav-item" id="nav-schedule" onclick="switchView('schedule')">
+      <span class="nav-icon">📅</span>
+      <span class="nav-label">Schedule</span>
+    </button>
+    <button class="nav-item" id="nav-stats" onclick="switchView('stats')">
+      <span class="nav-icon">📊</span>
+      <span class="nav-label">Stats</span>
+    </button>
+  </nav>
+
+  <!-- ════════════ DAY BOTTOM SHEET ════════════ -->
+  <div class="day-sheet" id="day-sheet">
+    <div class="sheet-backdrop" id="sheet-backdrop"></div>
+    <div class="sheet-panel" id="sheet-panel">
+      <!-- Filled by openDaySheet() -->
+    </div>
+  </div>
+
+  <!-- ════════════ OVERLAYS ════════════ -->
+  <div class="confetti-container" id="confetti-container"></div>
+  <div class="toast" id="toast"></div>
+
+  <!-- ════════════ APP ════════════ -->
+  <script src="app.js"></script>
+
+</body>
+
+</html>
