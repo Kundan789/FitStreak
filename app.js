@@ -60,7 +60,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Squats',
                 sets: '3 × 15',
-                gifId: 'DhMl549', videoId: 'psbZy1cWgqd2z28p',
+                gifId: 'DhMl549', videoId: 'xqvCmoLULNY',
                 target: 'Quads, Glutes',
                 instructions: [
                     'Stand feet shoulder-width, toes slightly out.',
@@ -1014,5 +1014,6 @@ function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
 
 
