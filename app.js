@@ -60,7 +60,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Squats',
                 sets: '3 × 15',
-                gifId: 'DhMl549', videoId: 'U5ZX_pXKj6E',
+                gifId: 'DhMl549', videoId: 'psbZy1cWgqd2z28p',
                 target: 'Quads, Glutes',
                 instructions: [
                     'Stand feet shoulder-width, toes slightly out.',
@@ -112,7 +112,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Skipping Rope',
                 sets: '5–8 min continuous',
-                gifId: 'H1PESYI', videoId: 'a2l9zEXHOVQ',
+                gifId: 'H1PESYI', videoId: 'HpHuxkgpQH7Y1rby',
                 target: 'Cardio, Calves, Shoulders',
                 instructions: [
                     'Hold rope handles, swing over head and under feet.',
@@ -212,7 +212,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Skipping Rope',
                 sets: '10 min continuous',
-                gifId: 'H1PESYI', videoId: 'a2l9zEXHOVQ',
+                gifId: 'H1PESYI', videoId: 'HpHuxkgpQH7Y1rby',
                 target: 'Full Body Cardio',
                 instructions: [
                     'Warm up slow for first 2 minutes.',
@@ -274,7 +274,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Lunges',
                 sets: '3 × 12 each leg',
-                gifId: 'ecl28tP', videoId: 'L8fvSOPAo1I',
+                gifId: 'ecl28tP', videoId: 'c1WZ4Mqq129FP2xc',
                 target: 'Quads, Glutes, Hamstrings',
                 instructions: [
                     'Stand with feet together, hands on hips or hold dumbbells.',
@@ -1014,4 +1014,5 @@ function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
 
