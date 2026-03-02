@@ -481,7 +481,7 @@ const DIET_TIPS = [
 // ────────────────────────────────────────────────
 // STREAK & STORAGE
 // ────────────────────────────────────────────────
-const STOR_KEY = 'fitstreak-data';
+const STORE_KEY = 'fitstreak-data';
 
 function loadData() {
     try {
@@ -1014,3 +1014,4 @@ function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
