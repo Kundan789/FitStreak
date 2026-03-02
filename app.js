@@ -112,7 +112,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Skipping Rope',
                 sets: '5–8 min continuous',
-                gifId: 'H1PESYI', videoId: 'HpHuxkgpQH7Y1rby',
+                gifId: 'H1PESYI', videoId: 'cfnqZhB0dEM',
                 target: 'Cardio, Calves, Shoulders',
                 instructions: [
                     'Hold rope handles, swing over head and under feet.',
@@ -212,7 +212,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Skipping Rope',
                 sets: '10 min continuous',
-                gifId: 'H1PESYI', videoId: 'HpHuxkgpQH7Y1rby',
+                gifId: 'H1PESYI', videoId: 'cfnqZhB0dEM',
                 target: 'Full Body Cardio',
                 instructions: [
                     'Warm up slow for first 2 minutes.',
@@ -274,7 +274,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Lunges',
                 sets: '3 × 12 each leg',
-                gifId: 'ecl28tP', videoId: 'c1WZ4Mqq129FP2xc',
+                gifId: 'ecl28tP', videoId: '7SMzPn4LGjQ',
                 target: 'Quads, Glutes, Hamstrings',
                 instructions: [
                     'Stand with feet together, hands on hips or hold dumbbells.',
@@ -287,7 +287,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Goblet Squats',
                 sets: '3 × 15',
-                gifId: 'ZA8b5hc', videoId: 'CzM7DxrZMNc',
+                gifId: 'ZA8b5hc', videoId: 'Mu7aVOjEBdA',
                 target: 'Quads, Glutes, Core',
                 instructions: [
                     'Hold a dumbbell or kettlebell vertically at chest.',
@@ -375,7 +375,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Plank Shoulder Taps',
                 sets: '3 × 20 taps',
-                gifId: 'yRpV5TC', videoId: 'hhT3xvLhPVQ',
+                gifId: 'yRpV5TC', videoId: '5nAPdCdIVpg',
                 target: 'Core, Shoulder Stability',
                 instructions: [
                     'Start in high plank with wrists under shoulders.',
@@ -412,7 +412,7 @@ const WORKOUT_PLAN = [
             {
                 name: 'Skipping Rope',
                 sets: '1 min continuous',
-                gifId: 'H1PESYI', videoId: 'a2l9zEXHOVQ',
+                gifId: 'H1PESYI', videoId: 'cfnqZhB0dEM',
                 target: 'Cardio, Calves',
                 instructions: [
                     'Jump rope at medium-high intensity.',
@@ -1014,6 +1014,7 @@ function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
 
 
 
